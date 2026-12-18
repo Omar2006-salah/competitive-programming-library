@@ -31,6 +31,7 @@ competitive-programming-library/
 ├── Dynamic_Programming/
 │   ├── Bitmask_DP/
 │   ├── Digit_DP/
+│   ├── Knapsack/
 │   └── Other_DP/
 ├── Strings/
 │   └── Hashing/
@@ -67,6 +68,7 @@ competitive-programming-library/
 | Data Structures | Sparse Table | [range_min_query.cpp](Data_Structures/Sparse_Table/range_min_query.cpp) | st[i][k] holds the minimum over 2^k elements starting at i; a query merges |  |
 | Data Structures | Sqrt Decomposition | [lazy_range_add_range_assign_range_sum.cpp](Data_Structures/Sqrt_Decomposition/lazy_range_add_range_assign_range_sum.cpp) | Each block keeps its sum plus two lazy tags. Assign and add interact: an | O(sqrt n) per operation. |
 | Data Structures | Sqrt Decomposition | [point_update_range_min.cpp](Data_Structures/Sqrt_Decomposition/point_update_range_min.cpp) | The array is split into blocks of size sqrt(n). Each block stores the merge |  |
+| Data Structures | Sqrt Decomposition | [sqrt_on_sets.cpp](Data_Structures/Sqrt_Decomposition/sqrt_on_sets.cpp) | Sets are split by size around sqrt(total elements): small sets are updated | O(sqrt) per update and query. |
 | Data Structures | Trie | [binary_trie_insert_delete_max_xor.cpp](Data_Structures/Trie/binary_trie_insert_delete_max_xor.cpp) | Each node has two children plus a per-branch frequency counter, so a delete | O(32) per operation for 32-bit values. |
 | Data Structures | Trie | [max_xor_subarray.cpp](Data_Structures/Trie/max_xor_subarray.cpp) | subarray xor(l..r) = prefix[r] ^ prefix[l-1]. Keep every prefix xor in a | O(n * B), B = number of bits. |
 | Data Structures | Trie | [string_trie_prefix_count.cpp](Data_Structures/Trie/string_trie_prefix_count.cpp) | Every node keeps `prefix` (strings passing through it) and `end` (strings | O(/s/) per insert, O(/s/) per prefix query. |
@@ -86,10 +88,16 @@ competitive-programming-library/
 | Graphs | Tree Algorithms | [tree_depth.cpp](Graphs/Tree_Algorithms/tree_depth.cpp) | Plain DFS carrying the parent so the walk does not go back up; the deepest | O(n). |
 | Dynamic Programming | Bitmask DP | [bitmask_dp_example.cpp](Dynamic_Programming/Bitmask_DP/bitmask_dp_example.cpp) | A bitmask holds which elements are already used, so the state is | O(2^n * n) states. |
 | Dynamic Programming | Digit DP | [digit_dp_example.cpp](Dynamic_Programming/Digit_DP/digit_dp_example.cpp) | The number is processed as a string, one digit per state, with a flag for |  |
+| Dynamic Programming | Knapsack | [coin_change_count_ordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_ordered.cpp) | The coin loop is inside the sum loop, so 1+2 and 2+1 are counted separately. | O(sum * coins). |
+| Dynamic Programming | Knapsack | [coin_change_count_unordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_unordered.cpp) | The coin loop is outside and the sum loop inside, so each multiset is counted | O(sum * coins). |
+| Dynamic Programming | Knapsack | [knapsack_01_memo.cpp](Dynamic_Programming/Knapsack/knapsack_01_memo.cpp) | take-or-leave per item; the memo key is only the remaining weight, because | O(n * capacity). |
+| Dynamic Programming | Knapsack | [knapsack_by_value.cpp](Dynamic_Programming/Knapsack/knapsack_by_value.cpp) | When the capacity is huge but the total value is small, dp[v] = minimum | O(n * total value). |
 | Dynamic Programming | Other DP | [count_paths_recursion.cpp](Dynamic_Programming/Other_DP/count_paths_recursion.cpp) | The state is the current index, the transition tries every allowed move. |  |
+| Dynamic Programming | Other DP | [edit_distance.cpp](Dynamic_Programming/Other_DP/edit_distance.cpp) | dp[i][j] over the two prefixes; equal characters cost nothing, otherwise | O(n * m) time and memory. |
 | Dynamic Programming | Other DP | [fibonacci_memo.cpp](Dynamic_Programming/Other_DP/fibonacci_memo.cpp) | The recursion is unchanged; a dp array remembers states that would otherwise | O(n) states, O(1) transition. |
 | Dynamic Programming | Other DP | [generate_subsets_recursion.cpp](Dynamic_Programming/Other_DP/generate_subsets_recursion.cpp) | At each index you either take the element or leave it, and the base case | O(2^n) outputs. |
 | Dynamic Programming | Other DP | [lcs_with_reconstruction.cpp](Dynamic_Programming/Other_DP/lcs_with_reconstruction.cpp) | Fill the usual lcs[i][j] table, then walk back from (n, m): equal characters | O(n*m) time and memory. |
+| Dynamic Programming | Other DP | [longest_increasing_subsequence.cpp](Dynamic_Programming/Other_DP/longest_increasing_subsequence.cpp) | The note's CSES solution: keep the smallest possible tail for every length |  |
 | Dynamic Programming | Other DP | [max_subarray_kadane.cpp](Dynamic_Programming/Other_DP/max_subarray_kadane.cpp) | Keep the best sum ending at the current index; either extend it with the next | O(n) time, O(1) memory. |
 | Dynamic Programming | Other DP | [print_all_paths_dp.cpp](Dynamic_Programming/Other_DP/print_all_paths_dp.cpp) | dp[i][j] holds the list of paths reaching that cell, so the answer is |  |
 | Dynamic Programming | Other DP | [range_dp_groups.cpp](Dynamic_Programming/Other_DP/range_dp_groups.cpp) | dp[l][r][side] over a range plus a take/leave side, with a visited array so |  |
