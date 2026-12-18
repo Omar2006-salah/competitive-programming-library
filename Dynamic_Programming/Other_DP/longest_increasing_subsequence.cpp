@@ -1,7 +1,9 @@
-// Longest increasing subsequence
-// The note's CSES solution: keep the smallest possible tail for every length
-// and lower_bound the current element into that array, which gives O(n log n).
-// Source: Notion note "Increasing Subsequence"
+// Longest increasing subsequence, O(n^2) memoised version
+// f(i) = length of the LIS ending at i, computed by trying every j < i with
+// v[j] < v[i]. The note also keeps a vector of the sequences themselves for
+// comparing candidates. (For the O(n log n) version, keep the smallest tail per
+// length and lower_bound into it.)
+// Complexity: O(n^2).
 
 #include <bits/stdc++.h>
 using namespace std;

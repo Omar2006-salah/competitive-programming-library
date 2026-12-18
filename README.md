@@ -88,16 +88,16 @@ competitive-programming-library/
 | Graphs | Tree Algorithms | [tree_depth.cpp](Graphs/Tree_Algorithms/tree_depth.cpp) | Plain DFS carrying the parent so the walk does not go back up; the deepest | O(n). |
 | Dynamic Programming | Bitmask DP | [bitmask_dp_example.cpp](Dynamic_Programming/Bitmask_DP/bitmask_dp_example.cpp) | A bitmask holds which elements are already used, so the state is | O(2^n * n) states. |
 | Dynamic Programming | Digit DP | [digit_dp_example.cpp](Dynamic_Programming/Digit_DP/digit_dp_example.cpp) | The number is processed as a string, one digit per state, with a flag for |  |
-| Dynamic Programming | Knapsack | [coin_change_count_ordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_ordered.cpp) | The coin loop is inside the sum loop, so 1+2 and 2+1 are counted separately. | O(sum * coins). |
-| Dynamic Programming | Knapsack | [coin_change_count_unordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_unordered.cpp) | The coin loop is outside and the sum loop inside, so each multiset is counted | O(sum * coins). |
-| Dynamic Programming | Knapsack | [knapsack_01_memo.cpp](Dynamic_Programming/Knapsack/knapsack_01_memo.cpp) | take-or-leave per item; the memo key is only the remaining weight, because | O(n * capacity). |
+| Dynamic Programming | Knapsack | [coin_change_count_ordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_ordered.cpp) | Memoised recursion over the remaining sum; at each state every coin is tried, | O(target * coins) states. |
+| Dynamic Programming | Knapsack | [coin_change_count_unordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_unordered.cpp) ⚠️ | The coin loop is outside and the sum loop inside, so each multiset is counted | O(sum * coins). |
+| Dynamic Programming | Knapsack | [knapsack_01_memo.cpp](Dynamic_Programming/Knapsack/knapsack_01_memo.cpp) | take-or-leave per item, memo keyed by both the item and the remaining weight. | O(n * capacity). |
 | Dynamic Programming | Knapsack | [knapsack_by_value.cpp](Dynamic_Programming/Knapsack/knapsack_by_value.cpp) | When the capacity is huge but the total value is small, dp[v] = minimum | O(n * total value). |
 | Dynamic Programming | Other DP | [count_paths_recursion.cpp](Dynamic_Programming/Other_DP/count_paths_recursion.cpp) | The state is the current index, the transition tries every allowed move. |  |
 | Dynamic Programming | Other DP | [edit_distance.cpp](Dynamic_Programming/Other_DP/edit_distance.cpp) | dp[i][j] over the two prefixes; equal characters cost nothing, otherwise | O(n * m) time and memory. |
 | Dynamic Programming | Other DP | [fibonacci_memo.cpp](Dynamic_Programming/Other_DP/fibonacci_memo.cpp) | The recursion is unchanged; a dp array remembers states that would otherwise | O(n) states, O(1) transition. |
 | Dynamic Programming | Other DP | [generate_subsets_recursion.cpp](Dynamic_Programming/Other_DP/generate_subsets_recursion.cpp) | At each index you either take the element or leave it, and the base case | O(2^n) outputs. |
 | Dynamic Programming | Other DP | [lcs_with_reconstruction.cpp](Dynamic_Programming/Other_DP/lcs_with_reconstruction.cpp) | Fill the usual lcs[i][j] table, then walk back from (n, m): equal characters | O(n*m) time and memory. |
-| Dynamic Programming | Other DP | [longest_increasing_subsequence.cpp](Dynamic_Programming/Other_DP/longest_increasing_subsequence.cpp) | The note's CSES solution: keep the smallest possible tail for every length |  |
+| Dynamic Programming | Other DP | [longest_increasing_subsequence.cpp](Dynamic_Programming/Other_DP/longest_increasing_subsequence.cpp) | f(i) = length of the LIS ending at i, computed by trying every j < i with | O(n^2). |
 | Dynamic Programming | Other DP | [max_subarray_kadane.cpp](Dynamic_Programming/Other_DP/max_subarray_kadane.cpp) | Keep the best sum ending at the current index; either extend it with the next | O(n) time, O(1) memory. |
 | Dynamic Programming | Other DP | [print_all_paths_dp.cpp](Dynamic_Programming/Other_DP/print_all_paths_dp.cpp) | dp[i][j] holds the list of paths reaching that cell, so the answer is |  |
 | Dynamic Programming | Other DP | [range_dp_groups.cpp](Dynamic_Programming/Other_DP/range_dp_groups.cpp) | dp[l][r][side] over a range plus a take/leave side, with a visited array so |  |
@@ -138,6 +138,7 @@ These files are kept in the library but their implementation has a problem I did
 - [kosaraju_scc.cpp](Graphs/SCC/kosaraju_scc.cpp)
 - [zero_one_bfs.cpp](Graphs/Shortest_Paths/zero_one_bfs.cpp)
 - [farthest_node_from.cpp](Graphs/Tree_Algorithms/farthest_node_from.cpp)
+- [coin_change_count_unordered.cpp](Dynamic_Programming/Knapsack/coin_change_count_unordered.cpp)
 - [derangements.cpp](Mathematics/Combinatorics/derangements.cpp)
 
 ## Verification

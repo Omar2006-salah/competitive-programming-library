@@ -1,9 +1,7 @@
-// 0/1 knapsack with memoisation on the remaining capacity
-// take-or-leave per item; the memo key is only the remaining weight, because
-// that is the only thing the future depends on. Note's own solution to the
-// classic knapsack problem.
+// 0/1 knapsack with memoisation on (item index, remaining capacity)
+// take-or-leave per item, memo keyed by both the item and the remaining weight.
+// Note's own solution to the classic knapsack problem.
 // Complexity: O(n * capacity).
-// Source: Notion note "Normal Knapsack"
 
 #include <bits/stdc++.h>
 using namespace std;

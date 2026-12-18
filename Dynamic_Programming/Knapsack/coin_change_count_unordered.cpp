@@ -1,8 +1,10 @@
 // Coin change: count the ways to make a sum, order not counted (combinations)
 // The coin loop is outside and the sum loop inside, so each multiset is counted
 // once. The difference from the ordered version is only the loop order.
+// REVIEW: the note's version adds without taking the modulo after the addition
+// (`dp[sum] += dp[sum - v[i]] % MOD`), so the value can overflow for large
+// targets. Wrap the whole addition in a modulo if you use it as-is.
 // Complexity: O(sum * coins).
-// Source: Notion note "Coin Combinations II"
 
 #include <bits/stdc++.h>
 using namespace std;

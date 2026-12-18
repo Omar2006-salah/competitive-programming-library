@@ -1,7 +1,7 @@
-// Coin change: count the ordered ways to make a sum (permutations count)
-// The coin loop is inside the sum loop, so 1+2 and 2+1 are counted separately.
-// Complexity: O(sum * coins).
-// Source: Notion note "Coin Combinations I"
+// Coin change: count the ordered ways to reach a target (permutations count)
+// Memoised recursion over the remaining sum; at each state every coin is tried,
+// so 1+2 and 2+1 are counted separately.
+// Complexity: O(target * coins) states.
 
 #include <bits/stdc++.h>
 using namespace std;
