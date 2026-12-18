@@ -56,7 +56,7 @@ competitive-programming-library/
 | Category | Subcategory | File | What it does | Complexity |
 |---|---|---|---|---|
 | Data Structures | DSU | [dsu_simple_union.cpp](Data_Structures/DSU/dsu_simple_union.cpp) | Merges by making the smaller leader the parent of the bigger one, which keeps | O(n) worst case per find without path compression. |
-| Data Structures | DSU | [dsu_union_by_size_alt.cpp](Data_Structures/DSU/dsu_union_by_size_alt.cpp) ⚠️ | silently patch: (1) `sizes` is never resized, so sizes[i] writes out of |  |
+| Data Structures | DSU | [dsu_union_by_size_alt.cpp](Data_Structures/DSU/dsu_union_by_size_alt.cpp) ⚠️ | see the file header |  |
 | Data Structures | DSU | [dsu_union_by_size_path_compression.cpp](Data_Structures/DSU/dsu_union_by_size_path_compression.cpp) | find_root flattens the path on the way back (amortised near O(1)); union | O(alpha(n)) amortised per operation. |
 | Data Structures | Dynamic Segment Tree | [point_add_range_sum.cpp](Data_Structures/Dynamic_Segment_Tree/point_add_range_sum.cpp) | Nodes are created only along the paths that are actually touched, so the | O(log C) per update and query, C = coordinate range size. |
 | Data Structures | Fenwick Tree | [bit_full_template.cpp](Data_Structures/Fenwick_Tree/bit_full_template.cpp) | Point add, prefix sum, range sum, point set, plus lower_bound on the prefix | O(log n) per operation, O(n) memory. |
@@ -129,15 +129,15 @@ competitive-programming-library/
 | Tricks | - | [interactive_problem_template.cpp](Tricks/interactive_problem_template.cpp) | The judge hides the input. You print a query, flush, then read the answer. |  |
 | Miscellaneous | Big Integer Strings | [big_integer_strings.cpp](Miscellaneous/Big_Integer_Strings/big_integer_strings.cpp) | normalize (strip leading zeros), add, subtract (a >= b), multiply, divide by | O(len) for add/sub/mod/div, O(len(a)*len(b)) for multiply. |
 | Miscellaneous | - | [template.cpp](Miscellaneous/template.cpp) | The macro block that appears at the top of almost every note in the |  |
-| tests | - | [bit.cpp](tests/bit.cpp) |  |  |
-| tests | - | [dsu.cpp](tests/dsu.cpp) |  |  |
-| tests | - | [lazy_segment_tree.cpp](tests/lazy_segment_tree.cpp) |  |  |
-| tests | - | [lca.cpp](tests/lca.cpp) |  |  |
-| tests | - | [mo.cpp](tests/mo.cpp) |  |  |
-| tests | - | [ncr.cpp](tests/ncr.cpp) |  |  |
-| tests | - | [segment_tree.cpp](tests/segment_tree.cpp) |  |  |
-| tests | - | [segment_tree_2d.cpp](tests/segment_tree_2d.cpp) |  |  |
-| tests | - | [sieve.cpp](tests/sieve.cpp) |  |  |
+| tests | - | [bit.cpp](tests/bit.cpp) | see the file header |  |
+| tests | - | [dsu.cpp](tests/dsu.cpp) | see the file header |  |
+| tests | - | [lazy_segment_tree.cpp](tests/lazy_segment_tree.cpp) | see the file header |  |
+| tests | - | [lca.cpp](tests/lca.cpp) | see the file header |  |
+| tests | - | [mo.cpp](tests/mo.cpp) | see the file header |  |
+| tests | - | [ncr.cpp](tests/ncr.cpp) | see the file header |  |
+| tests | - | [segment_tree.cpp](tests/segment_tree.cpp) | see the file header |  |
+| tests | - | [segment_tree_2d.cpp](tests/segment_tree_2d.cpp) | see the file header |  |
+| tests | - | [sieve.cpp](tests/sieve.cpp) | see the file header |  |
 
 ## Needs review
 
