@@ -45,8 +45,9 @@ competitive-programming-library/
 ├── Bitwise/
 ├── Greedy/
 ├── Tricks/
-└── Miscellaneous/
-    └── Big_Integer_Strings/
+├── Miscellaneous/
+│   └── Big_Integer_Strings/
+└── tests/
 └── README.md
 ```
 
@@ -128,6 +129,15 @@ competitive-programming-library/
 | Tricks | - | [interactive_problem_template.cpp](Tricks/interactive_problem_template.cpp) | The judge hides the input. You print a query, flush, then read the answer. |  |
 | Miscellaneous | Big Integer Strings | [big_integer_strings.cpp](Miscellaneous/Big_Integer_Strings/big_integer_strings.cpp) | normalize (strip leading zeros), add, subtract (a >= b), multiply, divide by | O(len) for add/sub/mod/div, O(len(a)*len(b)) for multiply. |
 | Miscellaneous | - | [template.cpp](Miscellaneous/template.cpp) | The macro block that appears at the top of almost every note in the |  |
+| tests | - | [bit.cpp](tests/bit.cpp) |  |  |
+| tests | - | [dsu.cpp](tests/dsu.cpp) |  |  |
+| tests | - | [lazy_segment_tree.cpp](tests/lazy_segment_tree.cpp) |  |  |
+| tests | - | [lca.cpp](tests/lca.cpp) |  |  |
+| tests | - | [mo.cpp](tests/mo.cpp) |  |  |
+| tests | - | [ncr.cpp](tests/ncr.cpp) |  |  |
+| tests | - | [segment_tree.cpp](tests/segment_tree.cpp) |  |  |
+| tests | - | [segment_tree_2d.cpp](tests/segment_tree_2d.cpp) |  |  |
+| tests | - | [sieve.cpp](tests/sieve.cpp) |  |  |
 
 ## Needs review
 
@@ -144,6 +154,8 @@ These files are kept in the library but their implementation has a problem I did
 ## Verification
 
 Every file here compiles on its own with `g++ -std=c++17`. Nine were also run against small assertions, not just compiled: Fenwick tree, DSU, sieve of Eratosthenes, modular nCr, LCA, segment tree (point update, range sum), lazy segment tree (range assign), 2D segment tree, and Mo algorithm (checked against a brute-force distinct count). The rest are compile-checked only, so treat any file in the review list with extra care.
+
+Run them yourself with `bash tests/run_tests.sh` (compiles and executes every test in `tests/`).
 
 ## Notes on how this was built
 
