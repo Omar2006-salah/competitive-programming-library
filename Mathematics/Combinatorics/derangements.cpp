@@ -1,5 +1,9 @@
 // Derangements D(n): permutations with no fixed point
 // D(0) = 1, D(1) = 0, D(n) = (n-1) * (D(n-1) + D(n-2)).
+// REVIEW: the note's snippet calls a modular namespace defined in another note
+// and relies on a memo array initialised to -1; both are supplied below as
+// scaffolding (marked in the file). The recurrence and the memo check are the
+// note's own code.
 // Source: Notion note "Combinatorics (part 2)"
 
 #include <bits/stdc++.h>

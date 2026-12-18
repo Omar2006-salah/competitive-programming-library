@@ -99,7 +99,7 @@ competitive-programming-library/
 | Strings | Hashing | [multi_mod_hash_init.cpp](Strings/Hashing/multi_mod_hash_init.cpp) | Comparing several independent moduli makes a collision practically |  |
 | Strings | Hashing | [prefix_hash_substring_compare.cpp](Strings/Hashing/prefix_hash_substring_compare.cpp) | pre[i] = hash of s[0..i]. hash(l..r) = (pre[r] - pre[l-1]) / base^l, which | O(n log n) build, O(log n) per query with power() on the fly. |
 | Strings | Hashing | [rolling_window_count_occurrences.cpp](Strings/Hashing/rolling_window_count_occurrences.cpp) | Slide a window of /t/ characters over s, maintaining the window hash by | O(/s/ log /s/) with per-step power(); O(/s/) with precomputed powers. |
-| Mathematics | Combinatorics | [derangements.cpp](Mathematics/Combinatorics/derangements.cpp) | D(0) = 1, D(1) = 0, D(n) = (n-1) * (D(n-1) + D(n-2)). |  |
+| Mathematics | Combinatorics | [derangements.cpp](Mathematics/Combinatorics/derangements.cpp) ⚠️ | D(0) = 1, D(1) = 0, D(n) = (n-1) * (D(n-1) + D(n-2)). |  |
 | Mathematics | Combinatorics | [ncr_npr_modular.cpp](Mathematics/Combinatorics/ncr_npr_modular.cpp) | add, sub, mul, power, inv, divide under a global MOD, then fact[], invfact[] | O(N) precomputation, O(1) per nCr. |
 | Mathematics | Modular Arithmetic | [fast_power.cpp](Mathematics/Modular_Arithmetic/fast_power.cpp) | Squares the base and halves the exponent, multiplying into the result on every | O(log b). |
 | Mathematics | Number Theory | [chinese_remainder_theorem.cpp](Mathematics/Number_Theory/chinese_remainder_theorem.cpp) | Builds the product of the moduli, then for each congruence adds | O(k log M). |
@@ -130,6 +130,7 @@ These files are kept in the library but their implementation has a problem I did
 - [kosaraju_scc.cpp](Graphs/SCC/kosaraju_scc.cpp)
 - [zero_one_bfs.cpp](Graphs/Shortest_Paths/zero_one_bfs.cpp)
 - [farthest_node_from.cpp](Graphs/Tree_Algorithms/farthest_node_from.cpp)
+- [derangements.cpp](Mathematics/Combinatorics/derangements.cpp)
 
 ## Notes on how this was built
 
