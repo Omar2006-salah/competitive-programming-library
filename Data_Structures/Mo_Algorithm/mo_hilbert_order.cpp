@@ -1,8 +1,11 @@
-// Mo's algorithm with Hilbert-curve ordering
+// Mo's algorithm with Hilbert-curve ordering (skeleton)
 // Instead of sorting by (block of l, r), the queries are sorted by their
 // position on a Hilbert curve over the (l, r) plane. Consecutive queries are
 // then close in both coordinates, which cuts the pointer movement and is the
 // usual speed-up over plain block ordering.
+// add(i) and rmv(i) are empty on purpose: they are the per-problem part (a
+// frequency array and a counter, a sum, whatever the query needs). Fill them
+// and the Mo() loop is complete.
 // Complexity: O((n + q) sqrt n) with a much smaller constant.
 // Source: Notion note "Mo Algorithm"
 
