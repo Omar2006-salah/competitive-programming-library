@@ -132,6 +132,10 @@ These files are kept in the library but their implementation has a problem I did
 - [farthest_node_from.cpp](Graphs/Tree_Algorithms/farthest_node_from.cpp)
 - [derangements.cpp](Mathematics/Combinatorics/derangements.cpp)
 
+## Verification
+
+Every file here compiles on its own with `g++ -std=c++17`. Five of them were also run against small assertions (not just compiled): Fenwick tree, DSU, sieve of Eratosthenes, modular nCr, and LCA. The rest are compile-checked only, so treat any file marked in the review list with extra care.
+
 ## Notes on how this was built
 
 - Source: my Notion workspace, read page by page (Arabic explanations read first, then the code blocks extracted).
