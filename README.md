@@ -45,9 +45,8 @@ competitive-programming-library/
 ├── Bitwise/
 ├── Greedy/
 ├── Tricks/
-├── Miscellaneous/
-│   └── Big_Integer_Strings/
-└── tests/
+└── Miscellaneous/
+    └── Big_Integer_Strings/
 └── README.md
 ```
 
@@ -129,15 +128,6 @@ competitive-programming-library/
 | Tricks | - | [interactive_problem_template.cpp](Tricks/interactive_problem_template.cpp) | The judge hides the input. You print a query, flush, then read the answer. |  |
 | Miscellaneous | Big Integer Strings | [big_integer_strings.cpp](Miscellaneous/Big_Integer_Strings/big_integer_strings.cpp) | normalize (strip leading zeros), add, subtract (a >= b), multiply, divide by | O(len) for add/sub/mod/div, O(len(a)*len(b)) for multiply. |
 | Miscellaneous | - | [template.cpp](Miscellaneous/template.cpp) | The macro block that appears at the top of almost every note in the |  |
-| tests | - | [bit.cpp](tests/bit.cpp) | see the file header |  |
-| tests | - | [dsu.cpp](tests/dsu.cpp) | see the file header |  |
-| tests | - | [lazy_segment_tree.cpp](tests/lazy_segment_tree.cpp) | see the file header |  |
-| tests | - | [lca.cpp](tests/lca.cpp) | see the file header |  |
-| tests | - | [mo.cpp](tests/mo.cpp) | see the file header |  |
-| tests | - | [ncr.cpp](tests/ncr.cpp) | see the file header |  |
-| tests | - | [segment_tree.cpp](tests/segment_tree.cpp) | see the file header |  |
-| tests | - | [segment_tree_2d.cpp](tests/segment_tree_2d.cpp) | see the file header |  |
-| tests | - | [sieve.cpp](tests/sieve.cpp) | see the file header |  |
 
 ## Needs review
 
