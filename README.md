@@ -153,7 +153,7 @@ These files are kept in the library but their implementation has a problem I did
 
 ## Verification
 
-Every file here compiles on its own with `g++ -std=c++17`. Nine were also run against small assertions, not just compiled: Fenwick tree, DSU, sieve of Eratosthenes, modular nCr, LCA, segment tree (point update, range sum), lazy segment tree (range assign), 2D segment tree, and Mo algorithm (checked against a brute-force distinct count). The rest are compile-checked only, so treat any file in the review list with extra care.
+Every file here compiles on its own with `g++ -std=c++17`. Ten were also run against small assertions, not just compiled: Fenwick tree, DSU, sieve of Eratosthenes, modular nCr, LCA, segment tree (point update, range sum), lazy segment tree (range assign), 2D segment tree, Mo algorithm (checked against a brute-force distinct count), and the prefix-hash substring comparison. The rest are compile-checked only, so treat any file in the review list with extra care.
 
 Run them yourself with `bash tests/run_tests.sh` (compiles and executes every test in `tests/`).
 
